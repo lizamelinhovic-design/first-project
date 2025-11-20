@@ -1,0 +1,77 @@
+h1 {
+    background-color:lightpink;
+    text-align:center;
+    color:dimgrey;
+    text-transform: uppercase;
+    padding: 10px;   
+}
+
+img {
+    width: 620px;
+    margin: 20px;
+    border: 10px solid lightcoral;
+}
+
+.last-image {
+    border-bottom: 10px solid lightsalmon;
+}
+
+.second-image {
+    border-top-left-radius: 345px 110px;
+    border-bottom-right-radius:345px 110px;
+}
+
+body {
+    background-color:bisque;
+}
+
+ul {
+    color:rgb(206, 141, 119);
+}
+
+.underline {
+     text-decoration: underline;
+}
+
+.dog-day {
+    color:rgb(166, 94, 70);
+    list-style: circle;
+}
+
+a{
+    color: indianred;
+    text-decoration: none;
+    font-style: italic;
+}
+
+span{
+    color: salmon;
+    font-weight: bold;
+}
+
+.border-text {
+    border-top: 4px solid rgb(198, 111, 102);
+    border-right: 5px dashed rgb(246, 213, 174);
+    border-bottom: 4px dotted rgb(248, 104, 126);
+    border-left: 5px double rgb(163, 81, 81);
+}
+
+.selected-text {
+    color: rgb(234, 155, 216);
+}
+
+.mini-image {
+    width: 200px;
+    border: 4px solid rgb(191, 100, 100);
+    vertical-align: middle;
+}
+
+.last-li {
+    color:rgb(192, 151, 102);
+    background-color: rgb(147, 71, 71);
+}
+
+ol {
+
+list-style-position: inside;
+}
